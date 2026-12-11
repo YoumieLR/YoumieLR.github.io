@@ -1,0 +1,131 @@
+% ============================================================
+%  CV - Youleydi Laberge-Ramirez
+%  Compiler avec pdfLaTeX (RStudio : bouton "Compile PDF")
+% ============================================================
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1.8cm]{geometry}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage[hidelinks]{hyperref}
+
+% ---------- Couleurs et style ----------
+\definecolor{accent}{RGB}{0,102,153}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0em}{}[{\color{accent}\titlerule}]
+\titlespacing*{\section}{0pt}{12pt}{6pt}
+
+\setlist[itemize]{leftmargin=1.4em, itemsep=1pt, topsep=2pt, label=\textcolor{accent}{\textbullet}}
+
+% Commande pour une entrée : titre, dates, lieu
+\newcommand{\entree}[3]{%
+  \textbf{#1} \hfill \textit{#2}\\
+  #3\par\smallskip}
+
+% ============================================================
+\begin{document}
+
+% ---------- En-tête ----------
+\begin{center}
+  {\Huge\bfseries\color{accent} Youleydi Laberge-Ramirez}\\[6pt]
+  \href{mailto:youleydi@yahoo.com}{youleydi@yahoo.com} \quad $\cdot$ \quad
+  (581) 849-3703 \quad $\cdot$ \quad
+  1-285 rue des Franciscains, Québec (Qc) G1R 1H9
+\end{center}
+
+% ---------- Objectif ----------
+\section{Objectif de carrière}
+Animée par le sens du service, je souhaite intégrer une équipe afin de mettre à profit
+mon sens des responsabilités, mes compétences organisationnelles et mon engagement
+envers la qualité. Dotée d'une expérience en supervision et en gestion d'équipe dans le
+domaine de l'enseignement de la natation, j'ai développé de solides compétences en
+coordination, en communication interpersonnelle et en gestion de l'expérience client.
+Mon objectif est de contribuer à un environnement accueillant et efficace, offrant un
+service attentif et favorisant la satisfaction et la fidélisation de la clientèle.
+
+% ---------- Formation ----------
+\section{Formation}
+\entree{Maîtrise en science politique -- avec mémoire}{sept. 2026 -- aujourd'hui}{Université Laval}
+\entree{Baccalauréat en science politique}{sept. 2023 -- avril 2026}{Université Laval}
+\entree{Diplôme d'études collégiales}{août 2021 -- mai 2023}{Cégep Garneau -- Sciences humaines, profil Relations humaines et sociétés}
+\entree{Diplôme d'études secondaires}{août 2016 -- juin 2021}{École secondaire Joseph-François-Perreault, Québec}
+
+% ---------- Expérience ----------
+\section{Expérience professionnelle}
+
+\entree{Gérante -- service à la clientèle}{oct. 2025 -- aujourd'hui}{Boutique IVY}
+\vspace{-6pt}
+\begin{itemize}
+  \item Gérer les opérations quotidiennes de la boutique, incluant l'ouverture, la fermeture et la supervision du personnel
+  \item Assurer le suivi des stocks et passer les commandes de nouveaux articles pour maintenir un inventaire optimal
+  \item Fidéliser la clientèle en offrant un conseil personnalisé et en gérant la relation client sur place et par téléphone
+\end{itemize}
+
+\entree{Monitrice en camp de jour}{mai 2024 -- août 2024}{Camp loisir du Saint-Sacrement}
+\vspace{-6pt}
+\begin{itemize}
+  \item Rédiger une programmation d'activités spécifiques à mon groupe chaque semaine
+  \item Communiquer efficacement avec les parents sur le progrès et le comportement des enfants
+  \item Participer aux réunions de planification et de formation avec l'équipe du camp de jour
+\end{itemize}
+
+\entree{Superviseure de bassin}{août 2022 -- nov. 2024}{Club de natation de Québec (CNQ)}
+\vspace{-6pt}
+\begin{itemize}
+  \item Assurer la sécurité des nageurs et le bon déroulement des cours
+  \item Superviser les apprentissages par les moniteurs et réaliser leur évaluation continue
+  \item Assister les moniteurs dans l'évaluation continue des nageurs et effectuer les changements de niveaux, si nécessaire
+  \item Assurer la transmission d'informations aux parents des nageurs
+\end{itemize}
+
+\entree{Monitrice en camp de jour}{juin 2023 -- août 2023}{Camp loisir du Faubourg}
+\vspace{-6pt}
+\begin{itemize}
+  \item Rédiger une programmation d'activités spécifiques à mon groupe chaque semaine
+  \item Assurer la sécurité des jeunes et le bon déroulement des activités
+  \item Surveiller l'état de santé et le bien-être des enfants et administrer les premiers soins au besoin
+  \item Superviser les repas et les collations de façon équilibrée et sécuritaire
+  \item Communiquer efficacement avec les parents et participer aux réunions d'équipe
+\end{itemize}
+
+\entree{Monitrice de natation}{oct. 2017 -- mai 2022}{Club de natation de Québec (CNQ)}
+\vspace{-6pt}
+\begin{itemize}
+  \item Assurer la sécurité des nageurs
+  \item Enseigner le programme visant l'apprentissage des quatre styles de nage
+  \item Compléter les évaluations de mi-session et de fin de session
+  \item Construire des plans de cours et adapter l'enseignement en fonction des nageurs
+\end{itemize}
+
+% ---------- Perfectionnement ----------
+\section{Perfectionnement}
+\begin{tabularx}{\textwidth}{@{}X r@{}}
+  \textbf{Premiers secours -- Camp de jour}, Société de sauvetage & juin 2023 \\
+  \textbf{Formation DAFA} (diplôme d'aptitude aux fonctions d'animateur), Centre communautaire Lucien-Borne & juin 2023 \\
+  \textbf{Mise à jour COVID-19 de moniteur CNQ}, PEPS Université Laval & sept. 2021 \\
+  \textbf{Mise à jour de moniteur CNQ}, PEPS Université Laval & mars 2019 \\
+  \textbf{Formation élémentaire de moniteur CNQ}, PEPS Université Laval & oct. 2017 \\
+\end{tabularx}
+
+% ---------- Bénévolat ----------
+\section{Activités bénévoles}
+\entree{Capitaine de l'équipe de natation des Élans}{sept. 2022 -- mai 2023}{Cégep Garneau, Québec}
+\entree{Bénévole lors d'un match de football des Élans}{sept. 2021}{Cégep Garneau, Québec -- Vente de nourriture et de produits dérivés}
+
+% ---------- Compétences et langues ----------
+\section{Compétences et langues}
+\begin{tabularx}{\textwidth}{@{}l X@{}}
+  \textbf{Compétences} & Sens des responsabilités, minutie, coopération et travail d'équipe,
+  leadership, aisance à communiquer, ponctualité, résistance au stress, créativité,
+  volonté d'acquérir de nouvelles compétences \\[4pt]
+  \textbf{Langues} & Français, anglais, espagnol \\
+\end{tabularx}
+
+\end{document}
