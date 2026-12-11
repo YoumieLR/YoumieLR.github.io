@@ -1,0 +1,127 @@
+---
+title: "La diplomatie vaccinale chinoise a-t-elle rendu la Chine plus présente au quotidien?"
+subtitle: "L'intérêt pour Huawei sur Google au Salvador et au Guatemala (2015-2025)"
+author: "Youmie Laberge-Ramirez"
+date: "Décembre 2026 · POL-6078 Outils numériques en sciences sociales"
+output:
+  html_document:
+    theme: flatly
+    toc: true
+    toc_float: true
+    number_sections: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+```
+
+# Question de recherche et hypothèse
+
+Avec ce projet, je voulais mieux comprendre comment la Chine essaie de rendre sa montée en puissance plus acceptable aux yeux des autres pays. Pendant la pandémie de COVID-19, Pékin a distribué des vaccins et du matériel médical en Amérique latine, mais pas à tout le monde. Je m'intéresse donc à cette « diplomatie vaccinale » et à ses effets possibles sur la place de la Chine dans la vie quotidienne en Amérique centrale. Dans cette section, je présente d'abord le concept de soft power, puis la façon dont la Chine l'a adapté, avant de m'attarder à la diplomatie sanitaire comme nouvel outil d'influence. Je termine avec ma question de recherche et mon hypothèse.
+
+## Le soft power : séduire plutôt que contraindre
+
+Le concept de soft power vient du politologue américain Joseph Nye, à la fin des années 1980. Selon lui, les éléments classiques de la puissance, comme l'armée, la population ou les ressources, ont perdu de l'importance au profit d'éléments immatériels comme la culture, l'éducation ou la technologie (Courmont, 2012, p. 288-289). Nye distingue le hard power, qui sert à changer ce que les autres font, du soft power, qu'il décrit comme « la capacité à changer ce que les autres veulent en raison de sa force d'attraction » (Nye, cité dans Courmont, 2012, p. 289). Il précise ensuite que cette puissance repose sur trois sources : la culture, les valeurs politiques internes et la politique étrangère. Ce qui m'a surtout frappée, c'est que ces ressources ne fonctionnent que si les autres les trouvent légitimes, crédibles et attirantes (Courmont, 2012, p. 289). Autrement dit, le soft power ne dépend pas seulement de ce qu'un pays fait, mais aussi de la façon dont les autres le perçoivent.
+
+## Un soft power « à la chinoise »
+
+Même si l'idée vient des États-Unis, la Chine se l'est appropriée en la transformant. Courmont explique que les chercheurs et les dirigeants chinois ont tellement reconstruit le concept de Nye qu'on peut parler d'un véritable « soft power chinois » (Courmont, 2012, p. 291). L'école de pensée dominante, appelée « école culturelle » ou « école de Shanghai », voit la culture comme la source principale de l'attractivité du pays et recommande de promouvoir la culture chinoise à l'international (Courmont, 2012, p. 291). Cette vision est devenue un principe politique officiel au XVIIe Congrès du Parti communiste chinois en 2007 (Courmont, 2012, p. 291-292). Wang confirme d'ailleurs que c'était la première fois qu'un document des plus hautes autorités chinoises faisait la promotion du soft power (Wang, 2008, p. 258).
+
+Concrètement, la Chine a mis beaucoup de moyens dans cette stratégie : des instituts Confucius, des « années de la Chine » dans différents pays, et de grands événements comme les Jeux olympiques de Pékin et l'Exposition universelle de Shanghai (Courmont, 2012, p. 293). Tout s'est fait très vite : le premier institut Confucius a ouvert à Séoul en 2004, et à la fin de 2007, on en comptait déjà 210 dans 64 pays et régions (Wang, 2008, p. 265). Pour Wang, le but de la diplomatie publique chinoise est de faire passer la montée en puissance du pays d'une ascension inquiétante (*hard rise*) à une ascension rassurante (*soft rise*) (Wang, 2008, p. 258). Il remarque aussi que la diplomatie chinoise s'est longtemps concentrée sur les relations entre dirigeants en négligeant les populations (Wang, 2008, p. 260). C'est justement cette lacune que le soft power cherche à combler.
+
+Les pays du Sud, dont ceux d'Amérique latine, sont particulièrement visés. La Chine y a investi des sommes importantes, souvent sans demander de contrepartie, pour faire reconnaître son statut de grande puissance (Courmont, 2012, p. 294). Courmont reste toutefois critique : la nature du régime chinois et des investissements qui ne tiennent pas toujours compte des équilibres locaux peuvent faire ressembler ce soft power à du hard power (Courmont, 2012, p. 299).
+
+## La diplomatie sanitaire : une nouvelle façon de séduire
+
+La pandémie a donné à la Chine un nouvel outil. Rosas González et ses collègues expliquent que Pékin utilise la « diplomatie du panda » et la diplomatie de la santé mondiale pour gagner les cœurs et les esprits de la communauté internationale, et pour atténuer l'image d'une « menace chinoise » (Rosas González et al., 2023, p. 85). Cette diplomatie sanitaire ne date pas de la pandémie : dès 2017, la Chine et l'Organisation mondiale de la santé ont signé un protocole d'entente qui a donné naissance à la « Route de la soie de la santé », liée aux nouvelles routes de la soie (Rosas González et al., 2023, p. 97).
+
+Dans les Caraïbes, Constant montre que cette « diplomatie du masque et du vaccin » a permis à la Chine de se présenter comme une puissance responsable et solidaire, à un moment où les États-Unis avaient du mal à gérer la crise chez eux (Constant, 2021, p. 169). Selon lui, l'influence chinoise repose sur quatre leviers : un discours axé sur la responsabilité et la solidarité, un réseau diplomatique très développé, une coopération bilatérale peu conditionnelle et la mobilisation des communautés d'origine chinoise (Constant, 2021, p. 177-178). Il nuance quand même les effets culturels de cette stratégie : malgré les instituts Confucius et les bourses d'études, les références culturelles nord-américaines restent dominantes dans la région (Constant, 2021, p. 184).
+
+En lisant ces textes, j'ai remarqué une chose importante : l'aide chinoise n'est pas complètement sans conditions. Le seul point sur lequel Pékin ne fait aucun compromis, c'est la reconnaissance de Taïwan (Constant, 2021, p. 181). En Amérique latine, l'aide chinoise a d'ailleurs servi, entre autres, à isoler Taïwan (Rosas González et al., 2023, p. 111). On le voit bien avec les vaccins. Le Nicaragua, qui reconnaissait Taïwan, a été exclu des dons et même des contrats d'achat jusqu'à son changement de reconnaissance en décembre 2021 (Rosas González et al., 2023, p. 121). À l'inverse, le Salvador, qui avait rompu avec Taïwan en 2018, a acheté deux millions de doses de Sinovac et a reçu 150 000 doses supplémentaires en don, ce qui est l'une des rares exceptions dans la région (Rosas González et al., 2023, p. 116). Le Guatemala et le Honduras, eux, reconnaissaient encore Taïwan (Rosas González et al., 2023, p. 111) et n'apparaissent pas dans la liste des contrats d'achat de vaccins chinois en Amérique latine (Rosas González et al., 2023, p. 116).
+
+## Question de recherche
+
+Les auteurs que j'ai lus décrivent bien les intentions et les outils de la diplomatie sanitaire chinoise, mais ils mesurent peu ses effets sur la population elle-même. Constant observe même que l'influence culturelle chinoise reste limitée dans les Caraïbes (Constant, 2021, p. 184). J'ai donc voulu vérifier si les dons de vaccins se sont accompagnés d'une présence plus forte de la Chine dans la vie de tous les jours. Ma question de recherche est la suivante : **l'intérêt du public pour une grande marque chinoise a-t-il augmenté davantage au Salvador, qui a reçu des vaccins chinois, qu'au Guatemala, qui n'en a pas reçu?**
+
+## Hypothèse
+
+Si la diplomatie sanitaire permet vraiment à la Chine de gagner les cœurs et les esprits (Rosas González et al., 2023, p. 85), son effet devrait être plus visible dans les pays qui ont reçu l'aide. **Mon hypothèse est donc que l'intérêt du public pour Huawei a augmenté davantage au Salvador après l'arrivée des vaccins chinois en 2021 qu'au Guatemala.** Si l'intérêt a évolué de la même manière dans les deux pays, cela irait plutôt dans le sens des constats plus prudents de Constant sur les limites de l'influence culturelle chinoise (Constant, 2021, p. 184).
+
+## Les outils utilisés pour cette étape
+
+Pour trouver mes sources, j'ai d'abord utilisé **Google Scholar** avec des mots-clés en français, en anglais et en espagnol, comme « soft power chinois », « China vaccine diplomacy » et « poder suave China ». C'était important pour moi de chercher en espagnol, puisque mon sujet porte sur l'Amérique latine, et c'est comme ça que j'ai trouvé l'article de Rosas González et al. (2023). Comme plusieurs articles étaient sur **JSTOR**, j'ai passé par l'accès de la **Bibliothèque de l'Université Laval** pour télécharger les textes complets. J'ai ensuite enregistré mes sources dans **Zotero**, ce qui m'a permis de garder mes PDF au même endroit et de produire ma bibliographie en format APA sans tout taper à la main.
+
+# Collecte de données
+
+Pour tester mon hypothèse, j'avais besoin d'une trace concrète de l'intérêt du public pour la Chine, sans pouvoir faire un sondage au Salvador et au Guatemala. J'ai choisi **Google Trends**, un outil gratuit de Google qui montre la popularité d'un terme de recherche dans un pays et sur une période donnés. Les résultats prennent la forme d'un indice de 0 à 100 : 100 correspond au mois où le terme a été le plus recherché dans le pays, et les autres mois sont calculés par rapport à ce pic.
+
+J'ai choisi le terme **« Huawei »** parce que c'est l'une des entreprises chinoises les plus visibles en Amérique centrale, à la fois pour ses téléphones et pour les infrastructures de télécommunications. C'était aussi un des indicateurs que j'avais prévus dans mon devis de recherche.
+
+Voici comment j'ai procédé :
+
+1. Sur trends.google.com, j'ai entré le terme « Huawei ».
+2. J'ai choisi le pays (d'abord El Salvador, puis Guatemala), la période du 1er janvier 2015 au 31 décembre 2025 et la catégorie « Toutes les catégories ». Sur une période aussi longue, Google Trends donne une valeur par mois.
+3. J'ai téléchargé chaque courbe en format CSV et renommé les fichiers `salvador.csv` et `guatemala.csv`.
+4. J'ai placé les fichiers dans le dossier `data` de mon projet sur GitHub, pour que n'importe qui puisse voir exactement les données que j'ai utilisées.
+
+```{r lecture}
+source("code/analyse.R", encoding = "UTF-8")
+head(donnees)
+```
+
+# Analyse et visualisation des données
+
+Pour l'analyse, j'ai utilisé **R** dans **RStudio**, avec le package **ggplot2** pour le graphique. Mon code se trouve dans le dossier `code` du projet. Il fait quatre choses :
+
+1. il lit les deux fichiers CSV et les nettoie (Google Trends écrit « <1 » pour les très petites valeurs, que j'ai remplacées par 0,5) ;
+2. il sépare les données en deux périodes : **avant** la pandémie (2015-2019) et **après** l'arrivée des vaccins chinois au Salvador (avril 2021 à 2025) ;
+3. il calcule l'intérêt moyen pour chaque pays et chaque période, ainsi que la variation en pourcentage ;
+4. il produit un graphique de l'évolution mensuelle dans les deux pays, avec une zone qui marque l'arrivée des vaccins chinois.
+
+## Résultats
+
+Le graphique ci-dessous présente l'évolution mensuelle de l'intérêt pour Huawei au Salvador et au Guatemala entre 2015 et 2025. La zone ombragée marque l'arrivée des vaccins chinois au Salvador en 2021. Le tableau qui l'accompagne compare l'intérêt moyen avant la pandémie et après l'arrivée des vaccins dans chaque pays, ainsi que la variation en pourcentage entre les deux périodes.
+
+```{r graphique, fig.width=9, fig.height=5.5, echo=FALSE}
+graphique
+```
+
+```{r tableau, echo=FALSE}
+knitr::kable(tableau, row.names = FALSE,
+             caption = "Intérêt moyen pour « Huawei » avant et après l'arrivée des vaccins chinois (indice Google Trends)")
+```
+Les résultats ne confirment pas mon hypothèse. Dans les deux pays, l'intérêt pour Huawei a fortement baissé après l'arrivée des vaccins chinois : il est passé en moyenne de 44,9 à 20,2 au Salvador (-55,1 %) et de 51,3 à 20,4 au Guatemala (-60,3 %). Le Salvador connaît donc une baisse un peu moins forte, mais l'écart de cinq points entre les deux pays me semble trop petit pour conclure à un effet de la diplomatie vaccinale.
+
+Le graphique montre surtout que les deux courbes suivent presque exactement la même tendance. Avant 2018, l'intérêt était un peu plus faible au Salvador qu'au Guatemala, mais les deux pays atteignent ensuite un sommet commun autour de 2019, puis déclinent de façon parallèle jusqu'en 2025. On remarque un petit pic au Salvador pendant la période des dons de vaccins, en 2021, mais il ne dure que quelques mois et ne change pas la tendance générale.
+
+Ces résultats suggèrent que l'intérêt pour Huawei dépend davantage de facteurs qui touchent toute la région, comme l'évolution du marché des téléphones ou les sanctions américaines contre l'entreprise, que de l'aide sanitaire chinoise. Ils vont plutôt dans le sens des constats prudents de Constant, selon qui la présence chinoise ne s'est pas encore traduite par une influence culturelle marquée auprès des populations (Constant, 2021, p. 184).
+
+## Limites
+
+Il faut lire ces résultats avec prudence. D'abord, l'indice de Google Trends est relatif à chaque pays : je ne peux donc pas dire que les Salvadoriens cherchent « plus » Huawei que les Guatémaltèques, seulement comparer comment l'intérêt évolue dans chaque pays. Ensuite, d'autres événements ont pu influencer les recherches, comme les sanctions américaines contre Huawei en 2019 ou la sortie de nouveaux téléphones. Enfin, une recherche Google ne veut pas dire qu'on a une image positive de la Chine : elle mesure l'intérêt, pas l'opinion. Constant fait d'ailleurs une distinction semblable quand il note que la présence chinoise n'a pas remplacé les références culturelles nord-américaines (Constant, 2021, p. 184).
+
+# Discussion : mes choix d'outils
+
+Pour justifier mes choix, je me suis basée sur les six critères de sélection présentés dans le livre du cours : l'accessibilité, l'existence d'une communauté d'utilisateurs, la popularité en sciences sociales, la compatibilité avec d'autres outils, la transparence et la réplicabilité, et l'adaptabilité (Rivest et Ouellet, 2026, chap. 1). Les auteurs précisent que ces critères ne sont pas des règles fixes, mais plutôt des questions que chaque chercheur doit se poser selon ses propres besoins (Rivest et Ouellet, 2026, chap. 1). C'est dans cet esprit que j'ai fait mes choix.
+
+**L'accessibilité** a été mon critère le plus important. Google Scholar, Google Trends, Zotero et R sont tous gratuits. Pour moi, c'est une question de valeurs : mon sujet porte sur l'Amérique centrale, et je trouve important qu'une chercheuse ou un étudiant du Salvador ou du Guatemala puisse refaire la même recherche sans payer pour une base de données comme Factiva. Rivest et Ouellet soulignent justement que les outils gratuits sont encore plus avantageux pour les chercheurs des pays du Sud global (Rivest et Ouellet, 2026, chap. 1).
+
+**La transparence et la réplicabilité** ont aussi guidé mes choix. Avec R, toutes les étapes de mon analyse sont écrites dans un script. N'importe qui peut télécharger les mêmes données sur Google Trends, lancer mon code et obtenir le même graphique. Avec Excel, plusieurs étapes auraient été faites à la main par des clics, et il aurait été plus difficile de les retracer. Publier mon projet sur GitHub va dans le même sens : mes données, mon code et mes résultats sont accessibles au même endroit.
+
+**La communauté d'utilisateurs et la popularité** ont aussi compté. R et ggplot2 sont très utilisés en science politique, et quand j'ai eu des problèmes, j'ai facilement trouvé de l'aide en ligne. Zotero est aussi un outil très répandu à l'université, ce qui facilite le partage de bibliographies.
+
+**Pour la compatibilité et l'adaptabilité**, Google Trends exporte ses données en CSV, un format que R lit directement, et R Markdown m'a permis de combiner mon texte, mon code et mon graphique dans une seule page Web publiée sur mon site. Si je veux ajouter un pays comme le Costa Rica ou un autre terme comme « Xiaomi », il me suffit de télécharger un nouveau fichier et d'ajouter une ligne de code.
+
+Je dois cependant reconnaître une **contradiction** dans mes choix : Google Trends est un outil fermé, et Google n'explique pas exactement comment il calcule son indice. Ça va un peu à l'encontre de mon souci de transparence. Je l'ai quand même choisi parce qu'aucun outil libre ne donne accès à des données de recherche aussi larges, mais c'est une limite dont je reste consciente. Au final, ce projet m'a montré que le choix d'un outil n'est jamais neutre : il dépend des valeurs du chercheur, mais aussi des compromis qu'il est prêt à faire.
+
+# Bibliographie
+
+Constant, F. (2021). La Chine dans les Caraïbes : enjeux géopolitiques et leviers d'influence. *Études caribéennes*, *48*, 168-194. https://www.jstor.org/stable/48785281
+
+Courmont, B. (2012). Le soft power chinois : entre stratégie d'influence et affirmation de puissance. *Revue d'études comparatives Est-Ouest*, *43*(1-2), 287-310. https://www.jstor.org/stable/27026078
+
+Rivest, J. et Ouellet, C. (2026). Choisir ses outils de recherche à l'ère du numérique. Dans A. Bibeau-Gagnon, A. Cloutier et Y. Dufresne (dir.), *Outils de recherche en sciences sociales numériques : de l'idéation à la publication scientifique* (chap. 1). CLESSN, Université Laval. https://clessn.github.io/livre-outils/
+
+Rosas González, M. C., Magaña Huerta, P. et Haro Barón, T. R. (2023). La Ruta Sanitaria de la Seda y el poder suave de la República Popular China ante el SARS-CoV-2. *Foro Internacional*, *63*(1), 85-132. https://doi.org/10.24201/fi.v63i1.2937
+
+Wang, Y. (2008). Public diplomacy and the rise of Chinese soft power. *The Annals of the American Academy of Political and Social Science*, *616*, 257-273. https://doi.org/10.1177/0002716207312757
